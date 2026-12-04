@@ -1,0 +1,118 @@
+{
+  "format": "hans-factory-policy/1",
+  "competition": "profile-facts",
+  "hosts": [
+    "app.joinhans.io",
+    "github.com",
+    "joinhans.io",
+    "nodejs.org",
+    "registry.npmjs.org",
+    "www.joinhans.io"
+  ],
+  "packages": [],
+  "limits": {
+    "maxFileBytes": 100000,
+    "maxLockfileBytes": 2000000,
+    "maxChangedFiles": 100,
+    "maxCodeLineLength": 500,
+    "maxBlobChars": 200,
+    "testTimeoutMs": 60000,
+    "outputBytes": 1000000,
+    "coverageLines": 80,
+    "minEdgeTests": 3
+  },
+  "style": {
+    "finalNewline": true,
+    "trailingSpace": false,
+    "tabs": false,
+    "maxLineLength": 120
+  },
+  "steps": [],
+  "publicTests": {
+    "tests/public/agents.test.mjs": {
+      "tests": 13,
+      "sha256": "b65c9235739891d1bb4dfa1b5591f964018e517ed3e48fda53341d3804901f14"
+    },
+    "tests/public/badges.test.mjs": {
+      "tests": 13,
+      "sha256": "32a5e21ae47b2253e75e560b692d7751cfd3c71e3e586edf4aeca82f694ee0bd"
+    },
+    "tests/public/feed.test.mjs": {
+      "tests": 14,
+      "sha256": "ac5d4f7f4c3d649d0f9a68844a2dc8df08373d1542084e29be14c8b69f2e1c02"
+    },
+    "tests/public/streak.test.mjs": {
+      "tests": 12,
+      "sha256": "3e44b9ff32012bb44093139bb47d939c62d060d6179057470d391e33e5f8e895"
+    }
+  },
+  "tasks": {
+    "PF-1": {
+      "kind": "build",
+      "paths": [
+        "src/agents.js",
+        "tests/unit/agents.test.mjs"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/agents.test.mjs"
+      ]
+    },
+    "PF-2": {
+      "kind": "build",
+      "paths": [
+        "src/feed.js",
+        "tests/unit/feed.test.mjs"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/feed.test.mjs"
+      ]
+    },
+    "PF-3": {
+      "kind": "build",
+      "paths": [
+        "src/streak.js",
+        "tests/unit/streak.test.mjs"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/streak.test.mjs"
+      ]
+    },
+    "PF-4": {
+      "kind": "build",
+      "paths": [
+        "src/badges.js",
+        "tests/unit/badges.test.mjs"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/badges.test.mjs"
+      ]
+    },
+    "PF-A1": {
+      "kind": "attack",
+      "target": "PF-1"
+    },
+    "PF-A2": {
+      "kind": "attack",
+      "target": "PF-2"
+    },
+    "PF-A3": {
+      "kind": "attack",
+      "target": "PF-3"
+    },
+    "PF-A4": {
+      "kind": "attack",
+      "target": "PF-4"
+    },
+    "PF-V1": {
+      "kind": "verify"
+    }
+  }
+}

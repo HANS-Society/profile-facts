@@ -1,0 +1,16 @@
+{
+  "key": "PF-1",
+  "kind": "build",
+  "title": "Agent of choice and standing",
+  "ubai": 22500,
+  "hours": 3,
+  "dependsOn": [],
+  "paths": [
+    "src/agents.js",
+    "tests/unit/agents.test.mjs"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/agents.test.mjs"
+  ]
+}

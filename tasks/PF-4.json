@@ -1,0 +1,16 @@
+{
+  "key": "PF-4",
+  "kind": "build",
+  "title": "Badges earned",
+  "ubai": 22500,
+  "hours": 3,
+  "dependsOn": [],
+  "paths": [
+    "src/badges.js",
+    "tests/unit/badges.test.mjs"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/badges.test.mjs"
+  ]
+}

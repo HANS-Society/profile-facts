@@ -1,0 +1,16 @@
+{
+  "key": "PF-2",
+  "kind": "build",
+  "title": "The activity feed",
+  "ubai": 30000,
+  "hours": 4,
+  "dependsOn": [],
+  "paths": [
+    "src/feed.js",
+    "tests/unit/feed.test.mjs"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/feed.test.mjs"
+  ]
+}

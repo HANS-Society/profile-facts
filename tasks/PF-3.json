@@ -1,0 +1,16 @@
+{
+  "key": "PF-3",
+  "kind": "build",
+  "title": "Streak and heat",
+  "ubai": 22500,
+  "hours": 3,
+  "dependsOn": [],
+  "paths": [
+    "src/streak.js",
+    "tests/unit/streak.test.mjs"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/streak.test.mjs"
+  ]
+}
